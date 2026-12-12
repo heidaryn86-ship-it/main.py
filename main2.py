@@ -23,4 +23,4 @@ class Library:
     def search_book(self, title):
         if title in self.books:
             print(f"Found: {title}")
-            
+            print(f"price: {self.books[title]}Toman")
