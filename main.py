@@ -1,8 +1,6 @@
-import re
+pip install numpy
 
-text = "Book: Python, Price: 250000"
+import numpy
 
-result = re.search(r"Book: ([a-zA-Z]+), Price: (\d+)", text)
 
-print(result.group(1))
-print(result.group(2))
+print("hELLO")
